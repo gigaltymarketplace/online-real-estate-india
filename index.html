@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Real Estate Marketplace – Buy Property Online | Gigalty</title>
+<meta name="description" content="Gigalty is your trusted real estate marketplace, connecting you with the best properties for sale, licensed real estate agents, registered builders, and real estate professionals.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"RealEstateAgent","name":"Gigalty","description":"Real estate marketplace to buy, sell and rent property in India","areaServed":"IN"}</script>
+</head>
+<body>
+<header><div class="wrap"><nav aria-label="Main">
+<a class="logo" href="index.html">Gigalty<b>.</b></a>
+<ul><li><a href="index.html" aria-current="page">Buy</a></li><li><a href="properties.html">Properties</a></li><li><a href="properties.html?mode=rent">Rent</a></li><li><a href="sell.html">Sell</a></li><li><a href="agents.html">Agents</a></li><li><a href="solutions.html">Solutions</a></li></ul>
+<a class="btn" href="sell.html">List property</a>
+</nav></div></header>
+<main>
+<div class="wrap hero">
+<h1>Real estate made easy and private.</h1>
+<p>Browse verified listings, talk to licensed agents, and sell or rent your property online across India.</p>
+<form class="search" id="search" role="search">
+<div class="tabs" role="group" aria-label="Listing type">
+<button type="button" data-mode="buy" aria-pressed="true">Buy</button>
+<button type="button" data-mode="rent" aria-pressed="false">Rent</button>
+</div>
+<div class="fields">
+<div><label for="q">City or locality</label><input id="q" placeholder="e.g. Nagpur, Bandra, Whitefield"></div>
+<div><label for="type">Property type</label><select id="type"><option value="">Any</option><option>Apartment</option><option>House</option><option>Plot</option><option>Commercial</option></select></div>
+<div><label for="max">Max budget</label><select id="max"></select></div>
+<div><label for="sort">Sort by</label><select id="sort"><option value="new">Newest</option><option value="lo">Price: low to high</option><option value="hi">Price: high to low</option></select></div>
+</div>
+</form>
+</div><section id="listings"><div class="wrap">
+<div class="head"><h2 id="ltitle">Properties for sale</h2><span class="count" id="count" aria-live="polite"></span></div>
+<div class="grid" id="grid"></div>
+</div></section><section><div class="wrap seo"><h2>Why Gigalty is a trusted real estate marketplace</h2><p>Gigalty is a <a href="https://gigalty.in/buy" target="_blank" rel="noopener">real estate marketplace</a> where you can <a href="https://gigalty.in/buy" target="_blank" rel="noopener">browse real estate</a> from verified owners, builders and brokers. As a <a href="https://gigalty.in/buy" target="_blank" rel="noopener">real estate platform</a> built for India, it works as a <a href="https://gigalty.in/buy" target="_blank" rel="noopener">property search platform</a> and one of the <a href="https://gigalty.in/buy" target="_blank" rel="noopener">best sites for real estate</a> for buyers who value privacy.</p><p>You can <a href="https://gigalty.in/buy" target="_blank" rel="noopener">buy and sell property online</a> in minutes. Explore <a href="https://gigalty.in/properties" target="_blank" rel="noopener">real estate listings</a> and <a href="https://gigalty.in/properties" target="_blank" rel="noopener">new real estate listings</a> on the properties page, talk to <a href="https://gigalty.in/agents" target="_blank" rel="noopener">licensed real estate agents</a>, or <a href="https://gigalty.in/sell" target="_blank" rel="noopener">list homes for sale</a> yourself. Looking to rent? Try <a href="https://gigalty.in/buy" target="_blank" rel="noopener">rent house sites in India</a> style filters and <a href="https://gigalty.in/properties" target="_blank" rel="noopener">find rental properties online</a>.</p><p>Every <a href="https://gigalty.in/buy" target="_blank" rel="noopener">licensed real estate broker</a> and <a href="https://gigalty.in/buy" target="_blank" rel="noopener">registered real estate broker</a> here offers <a href="https://gigalty.in/buy" target="_blank" rel="noopener">premier real estate services</a>. Unlike other <a href="https://gigalty.in/buy" target="_blank" rel="noopener">online real estate websites</a>, our <a href="https://gigalty.in/buy" target="_blank" rel="noopener">property listing software</a> and <a href="https://gigalty.in/buy" target="_blank" rel="noopener">rental property management app</a> are built for owners and agents too.</p></div></section><section id="lead"><div class="wrap"><div class="leadbox">
+<div><h2>Get a free callback</h2><p class="sub">Tell us what you are looking for. A licensed agent will call you, usually within one working day.</p></div>
+<form class="leadForm" data-src="callback-index"><div class="full"><label>Your name</label><input name="name" required autocomplete="name"></div>
+<div><label>Mobile number</label><input name="phone" type="tel" required pattern="[6-9][0-9]{9}" maxlength="10" inputmode="numeric" placeholder="10-digit number" autocomplete="tel"></div>
+<div><label>Email (optional)</label><input name="email" type="email" autocomplete="email"></div>
+<div><label>I want to</label><select name="interest"><option>Buy a property</option><option>Rent a property</option><option>Sell my property</option><option>Talk to an agent</option></select></div>
+<div><label>City</label><input name="city" placeholder="e.g. Nagpur"></div>
+<div class="full"><label>Message (optional)</label><textarea name="message" rows="2"></textarea></div>
+<label class="chk full"><input type="checkbox" name="consent" required> I agree to be contacted by Gigalty and its agents about my enquiry.</label>
+<button class="btn full" type="submit">Request callback</button>
+<p class="lmsg" role="status"></p></form>
+</div></div></section><section id="faq"><div class="wrap">
+<div class="head"><h2>Questions</h2></div>
+<details><summary>Is it free to list a property?</summary><p>Yes. Listing a property for sale or rent on this demo site costs nothing.</p></details>
+<details><summary>How are agents verified?</summary><p>Each agent shows a registration badge. In your real version, connect this to your RERA or licence check.</p></details>
+<details><summary>Can I rent a house here?</summary><p>Yes. Switch to the Rent tab to see monthly rental listings.</p></details>
+</div></section>
+</main>
+<dialog id="dlg"><button class="x" type="button" aria-label="Close" id="dlgx">×</button>
+<h3>Get property details</h3><p class="meta" id="dlgp" style="margin-bottom:12px"></p>
+<form class="leadForm" data-src="property-card"><input type="hidden" name="property"><div class="full"><label>Your name</label><input name="name" required autocomplete="name"></div>
+<div><label>Mobile number</label><input name="phone" type="tel" required pattern="[6-9][0-9]{9}" maxlength="10" inputmode="numeric" placeholder="10-digit number" autocomplete="tel"></div>
+<div><label>Email (optional)</label><input name="email" type="email" autocomplete="email"></div>
+<div><label>I want to</label><select name="interest"><option>Buy a property</option><option>Rent a property</option><option>Sell my property</option><option>Talk to an agent</option></select></div>
+<div><label>City</label><input name="city" placeholder="e.g. Nagpur"></div>
+<div class="full"><label>Message (optional)</label><textarea name="message" rows="2"></textarea></div>
+<label class="chk full"><input type="checkbox" name="consent" required> I agree to be contacted by Gigalty and its agents about my enquiry.</label>
+<button class="btn full" type="submit">Request callback</button>
+<p class="lmsg" role="status"></p></form></dialog>
+<footer><div class="wrap" style="display:block"><h2 style="font-size:1.2rem;margin-bottom:14px;color:var(--ink)">Popular searches</h2><div class="kw"><div><h3>Real estate agents</h3><ul><li><a href="https://gigalty.in/agents" target="_blank" rel="noopener">Real Estate Agents</a></li><li><a href="https://gigalty.in/agents" target="_blank" rel="noopener">Estate Agent</a></li><li><a href="https://gigalty.in/agents" target="_blank" rel="noopener">India Real Estate Agents</a></li><li><a href="https://gigalty.in/agents" target="_blank" rel="noopener">Licensed Real Estate Agents</a></li><li><a href="https://gigalty.in/agents" target="_blank" rel="noopener">Agents For Renting Property</a></li><li><a href="https://gigalty.in/agents" target="_blank" rel="noopener">Property Agent For Rent</a></li><li><a href="https://gigalty.in/agents" target="_blank" rel="noopener">Registered Real Estate Agents</a></li><li><a href="https://gigalty.in/agents" target="_blank" rel="noopener">Real Estate Agent Rent</a></li><li><a href="https://gigalty.in/agents" target="_blank" rel="noopener">Real Estate Agent Listing</a></li><li><a href="https://gigalty.in/agents" target="_blank" rel="noopener">Agent For House Rent</a></li></ul></div><div><h3>Real estate marketplace</h3><ul><li><a href="https://gigalty.in/buy" target="_blank" rel="noopener">Real Estate Marketplace</a></li><li><a href="https://gigalty.in/buy" target="_blank" rel="noopener">Best Sites For Real Estate</a></li><li><a href="https://gigalty.in/buy" target="_blank" rel="noopener">Licensed Real Estate Broker</a></li><li><a href="https://gigalty.in/buy" target="_blank" rel="noopener">Premier Real Estate Services</a></li><li><a href="https://gigalty.in/buy" target="_blank" rel="noopener">Registered Real Estate Broker</a></li><li><a href="https://gigalty.in/buy" target="_blank" rel="noopener">Online Real Estate Websites</a></li><li><a href="https://gigalty.in/buy" target="_blank" rel="noopener">Real Estate Platform</a></li><li><a href="https://gigalty.in/buy" target="_blank" rel="noopener">Rent House Sites In India</a></li><li><a href="https://gigalty.in/buy" target="_blank" rel="noopener">Buy And Sell Property Online</a></li><li><a href="https://gigalty.in/buy" target="_blank" rel="noopener">Rental Property Management App</a></li><li><a href="https://gigalty.in/buy" target="_blank" rel="noopener">Browse Real Estate</a></li><li><a href="https://gigalty.in/buy" target="_blank" rel="noopener">Property Listing Software</a></li><li><a href="https://gigalty.in/buy" target="_blank" rel="noopener">Property Search Platform</a></li></ul></div><div><h3>Property listings</h3><ul><li><a href="https://gigalty.in/properties" target="_blank" rel="noopener">Best Property Sites In India</a></li><li><a href="https://gigalty.in/properties" target="_blank" rel="noopener">Buy Property In India</a></li><li><a href="https://gigalty.in/properties" target="_blank" rel="noopener">Find Rental Properties Online</a></li><li><a href="https://gigalty.in/properties" target="_blank" rel="noopener">Property Listing Site</a></li><li><a href="https://gigalty.in/properties" target="_blank" rel="noopener">Property Listing Websites</a></li><li><a href="https://gigalty.in/properties" target="_blank" rel="noopener">Real Estate Listing Site</a></li><li><a href="https://gigalty.in/properties" target="_blank" rel="noopener">Real Estate Listings</a></li><li><a href="https://gigalty.in/properties" target="_blank" rel="noopener">Real Estate Property Listings</a></li><li><a href="https://gigalty.in/properties" target="_blank" rel="noopener">Commercial Real Estate Listings</a></li><li><a href="https://gigalty.in/properties" target="_blank" rel="noopener">Real Estate Listing Platform</a></li><li><a href="https://gigalty.in/properties" target="_blank" rel="noopener">New Real Estate Listings</a></li><li><a href="https://gigalty.in/properties" target="_blank" rel="noopener">Online Home Listing Sites</a></li><li><a href="https://gigalty.in/properties" target="_blank" rel="noopener">Online Real Estate Listing</a></li><li><a href="https://gigalty.in/properties" target="_blank" rel="noopener">Online Rental Listing</a></li></ul></div><div><h3>Sell property</h3><ul><li><a href="https://gigalty.in/sell" target="_blank" rel="noopener">Land For Sale</a></li><li><a href="https://gigalty.in/sell" target="_blank" rel="noopener">House Selling Sites</a></li><li><a href="https://gigalty.in/sell" target="_blank" rel="noopener">List Homes For Sale</a></li><li><a href="https://gigalty.in/sell" target="_blank" rel="noopener">Online Real Estate Sales Sites</a></li></ul></div></div><div class="kw"><div><h3>Gigalty official pages</h3><ul><li><a href="https://gigalty.in/buy" target="_blank" rel="noopener">Buy</a></li><li><a href="https://gigalty.in/sell" target="_blank" rel="noopener">Sell</a></li><li><a href="https://gigalty.in/solutions" target="_blank" rel="noopener">Solutions</a></li><li><a href="https://gigalty.in/faqs" target="_blank" rel="noopener">FAQs</a></li><li><a href="https://gigalty.in/about-us" target="_blank" rel="noopener">About us</a></li><li><a href="https://gigalty.in/legal" target="_blank" rel="noopener">Legal</a></li><li><a href="https://gigalty.in/privacy-policy" target="_blank" rel="noopener">Privacy policy</a></li></ul></div></div><div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px"><span>© 2026 Gigalty. Demo project, sample data only.</span><span><a href="#" id="csv">Download leads (CSV)</a> · <a href="#">Back to top</a></span></div></div></footer>
+<script src="app.js"></script>
+</body>
+</html>
