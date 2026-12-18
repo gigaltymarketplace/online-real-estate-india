@@ -1,0 +1,14 @@
+# Gigalty Marketplace — Online Real Estate India
+
+> Static real estate discovery and agent routing site for India, covering property listings, rentals, selling, agents, and marketplace solutions.
+
+## Primary Pages
+- [Home](https://gigaltymarketplace.github.io/online-real-estate-india/): Main overview of Gigalty Marketplace for India real estate.
+- [Properties](https://gigaltymarketplace.github.io/online-real-estate-india/properties.html): Property listings directory across India.
+- [Rental Properties](https://gigaltymarketplace.github.io/online-real-estate-india/properties.html?mode=rent): Filtered view for rental properties.
+- [Sell Property](https://gigaltymarketplace.github.io/online-real-estate-india/sell.html): Information and flow for listing a property for sale.
+- [Agents](https://gigaltymarketplace.github.io/online-real-estate-india/agents.html): Real estate agents directory and onboarding.
+- [Solutions](https://gigaltymarketplace.github.io/online-real-estate-india/solutions.html): Platform features and workflows.
+
+## Feeds & Crawl Metadata
+- [XML Sitemap](https://gigaltymarketplace.github.io/online-real-estate-india/sitemap.xml): Canonical URL index (last updated 2026-12-18).
