@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /online-real-estate-india/
+
+# AI / LLM crawlers
+User-agent: GPTBot
+Allow: /online-real-estate-india/
+
+User-agent: ClaudeBot
+Allow: /online-real-estate-india/
+
+User-agent: PerplexityBot
+Allow: /online-real-estate-india/
+
+User-agent: Google-Extended
+Allow: /online-real-estate-india/
+
+Sitemap: https://gigaltymarketplace.github.io/online-real-estate-india/sitemap.xml
